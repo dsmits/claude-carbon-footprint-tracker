@@ -4,7 +4,7 @@ Keeps a running estimate of the CO₂, energy and water behind your Claude Code
 usage, and shows it in Waybar or the terminal. Everything is computed locally with
 [EcoLogits](https://ecologits.ai); no usage data leaves the machine.
 
-    uv tool install --editable .
+    uv tool install .
     claude-footprint          # terminal report
     claude-footprint waybar   # JSON for a Waybar custom module
     claude-footprint json     # all the data, for any other display
